@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173f35">
+  <title>IP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=DM+Serif+Display&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">
+      <span class="brand-mark">IP</span>
+      <span><strong>IP</strong><small>Bộ câu hỏi ôn tập</small></span>
+    </a>
+    <div class="top-actions">
+      <div class="progress-copy"><span id="progressText">0 / 0 đã ôn</span><i><b id="progressBar"></b></i></div>
+      <button class="icon-button" id="themeButton" aria-label="Đổi giao diện">◐</button>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="eyebrow">NỘI DUNG</div>
+      <nav id="topicNav"></nav>
+    </aside>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">THIẾT KẾ & TRIỂN KHAI MẠNG IP</p>
+          <h1>Bộ câu hỏi ôn tập</h1>
+        </div>
+        <div class="stats">
+          <div><strong id="questionCount">0</strong><span>câu hỏi</span></div>
+          <div><strong id="topicCount">0</strong><span>chuyên đề</span></div>
+          <div><strong id="doneCount">0</strong><span>đã hoàn thành</span></div>
+        </div>
+      </section>
+
+      <section class="toolbar">
+        <label class="search">
+          <span>⌕</span>
+          <input id="searchInput" type="search" placeholder="Tìm nội dung, thuật ngữ hoặc số trang...">
+          <kbd>/</kbd>
+        </label>
+        <div class="filter-group" role="group" aria-label="Lọc câu hỏi">
+          <button class="filter active" data-filter="all">Tất cả</button>
+          <button class="filter" data-filter="todo">Chưa ôn</button>
+          <button class="filter" data-filter="review">Xem lại</button>
+          <button class="filter" data-filter="done">Đã ôn</button>
+        </div>
+      </section>
+
+      <section class="section-heading">
+        <div><span id="sectionNumber">01</span>
+          <h2 id="sectionTitle">Internet backbone</h2>
+        </div>
+        <div class="section-actions">
+          <p id="resultCount"></p>
+          <button class="reset-button" id="resetTopic">↻ Làm lại chuyên đề</button>
+        </div>
+      </section>
+
+      <section class="quiz-list" id="quizGrid"></section>
+      <div class="empty-state" id="emptyState" hidden>
+        <span>⌕</span>
+        <h3>Chưa tìm thấy câu phù hợp</h3>
+        <p>Thử một từ khóa khác hoặc bỏ bớt bộ lọc nhé.</p>
+      </div>
+    </main>
+  </div>
+
+  <dialog id="confirmDialog" class="confirm-dialog">
+    <div class="confirm-body">
+      <h3 id="confirmMessage"></h3>
+    </div>
+    <div class="confirm-actions">
+      <button id="confirmCancel" class="confirm-btn cancel">Huỷ</button>
+      <button id="confirmOk" class="confirm-btn ok">OK</button>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
